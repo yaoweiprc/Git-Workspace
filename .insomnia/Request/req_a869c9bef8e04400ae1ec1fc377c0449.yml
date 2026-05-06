@@ -1,10 +1,10 @@
 _id: req_a869c9bef8e04400ae1ec1fc377c0449
 type: Request
 parentId: wrk_9eb44107d6f945e982acf4ac234bc58d
-modified: 1768288118839
+modified: 1778050492998
 created: 1768288115010
-url: https://www.baidu.com
-name: New Request
+url: https://www.baidu.com/2
+name: New Request 2
 description: ""
 method: GET
 body: {}
